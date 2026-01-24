@@ -84,7 +84,7 @@ Personal finance dashboard with income/expense tracking and analytics.
 
 ## 🏆 Certifications & Achievements
 
-- **Oracle Certified Professional** - Java SE 17 Developer (Aug 2025)
+- **Oracle Certified Professional** - Java SE 17 Developer (Aug 2025) | [Verify Certificate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F87D999E11385F2E55DFD68AED5BFD6A20926AA42722DCDD68F6BC0EB02AF647)
 - **NPTEL Certification** - Cloud Computing (12 weeks)
 - **Winner** - Stock-O-Quest, VIT (Stock market simulation competition)
 - **Finance & Sponsorship Head** - Matrix Club, VIT (2024-2025)
