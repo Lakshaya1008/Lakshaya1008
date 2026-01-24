@@ -53,7 +53,8 @@ A comprehensive event management system with role-based access control for organ
 - Comprehensive API testing with Postman for fault tolerance
 
 ### 📧 Smart Email Assistant
-**Spring Boot • React.js • PostgreSQL • Gemini API**
+**Spring Boot • React.js • PostgreSQL • Gemini API**  
+🔗 [Live Demo](https://frontend-page-adkl.onrender.com/)
 
 AI-powered email generation tool with context-aware and tone-adjustable responses.
 
