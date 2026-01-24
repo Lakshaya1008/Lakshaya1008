@@ -74,14 +74,6 @@ Personal finance dashboard with income/expense tracking and analytics.
 
 ---
 
-## 📊 GitHub Stats
-
-![Lakshaya's GitHub stats](https://github-readme-stats.vercel.app/api?username=Lakshaya1008&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshaya1008&layout=compact&theme=radical)
-
----
-
 ## 🏆 Certifications & Achievements
 
 - **Oracle Certified Professional** - Java SE 17 Developer (Aug 2025) | [Verify Certificate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F87D999E11385F2E55DFD68AED5BFD6A20926AA42722DCDD68F6BC0EB02AF647)
