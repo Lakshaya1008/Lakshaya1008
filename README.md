@@ -13,6 +13,7 @@ I'm a Computer Science student passionate about building scalable backend system
 - 🔐 Experienced in **JWT authentication**, **Spring Security**, and **role-based access control**
 - 🌱 Currently learning testing frameworks, CI/CD pipelines, and microservices architecture
 - 📫 Reach me at: **Lakshayajain93@gmail.com**
+- 💼 Connect on LinkedIn: [Lakshaya Jain](https://www.linkedin.com/in/lakshaya-jain-195075252/)
 
 ---
 
