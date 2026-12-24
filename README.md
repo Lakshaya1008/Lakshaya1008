@@ -54,8 +54,7 @@ A comprehensive event management system with role-based access control for organ
 - Comprehensive API testing with Postman for fault tolerance
 
 ### 📧 Smart Email Assistant
-**Spring Boot • React.js • PostgreSQL • Gemini API**  
-🔗 [Live Demo](https://frontend-page-adkl.onrender.com/)
+**Spring Boot • React.js • PostgreSQL • Gemini API**
 
 AI-powered email generation tool with context-aware and tone-adjustable responses.
 
@@ -65,7 +64,8 @@ AI-powered email generation tool with context-aware and tone-adjustable response
 - Deployed full-stack application on Render
 
 ### 💰 Money Manager
-**Spring Boot • React • MySQL • JWT**
+**Spring Boot • React • MySQL • JWT**  
+🔗 [Live Demo](https://money.lakshayajain.dev)
 
 Personal finance dashboard with income/expense tracking and analytics.
 
