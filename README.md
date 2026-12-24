@@ -64,7 +64,7 @@ AI-powered email generation tool with context-aware and tone-adjustable response
 - Deployed full-stack application on Render
 
 ### 💰 Money Manager
-**Spring Boot • React • MySQL • JWT**  
+**Spring Boot • React • PostgreSQL • JWT**  
 🔗 [Live Demo](https://money.lakshayajain.dev)
 
 Personal finance dashboard with income/expense tracking and analytics.
@@ -72,7 +72,7 @@ Personal finance dashboard with income/expense tracking and analytics.
 - Developed category-based analytics with chart visualizations
 - Integrated Cloudinary for profile uploads and JWT security
 - Automated daily email reminders using Spring Scheduler
-- Implemented CSV export functionality for financial reports
+- Implemented Excel export functionality for financial reports
 
 ---
 
