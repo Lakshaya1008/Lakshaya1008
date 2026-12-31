@@ -33,6 +33,7 @@ I'm a Computer Science graduate passionate about building scalable backend syste
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -40,6 +41,8 @@ I'm a Computer Science graduate passionate about building scalable backend syste
 **Databases:**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
 **Tools & Platforms:**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -62,7 +65,9 @@ I'm a Computer Science graduate passionate about building scalable backend syste
 ### Software & Product Engineering Intern, Eli Lilly and Company
 *Jul 2026 to present*
 
+- Migrated 30+ web services spanning 1,500+ methods from a legacy Java platform to Python/FastAPI across PostgreSQL, SQL Server and Oracle
 - Own the core engine project of a Java configuration-driven API platform serving 1,500+ APIs defined across 100+ XML files, developing and debugging its features
+- Built an in-memory caching layer with per-method expiry, background refresh and size-based eviction, reducing repeated-call latency from 140 ms to under 4 ms in testing
 - Built the Kafka-based audit logging end to end, including both the producer and the consumer, recording API access events and persisting them to a database
 - Built a GitHub Actions test runner that sandboxes XML pull requests and validates API responses against golden data, validating 3–5 PRs daily
 - Contributed to a Go Kubernetes controller that rolls out replacement pods when XML/YAML config changes, keeping old pods live during the rollout
@@ -84,7 +89,7 @@ I'm a Computer Science graduate passionate about building scalable backend syste
 
 A comprehensive event management system with role-based access control for organizers and attendees.
 
-- Built concurrent seat-allocation workflows that handled 500+ simultaneous booking requests without double booking
+- Implemented pessimistic row-level locking to prevent ticket overselling, testing concurrency with 500 buyers competing for 100 available seats
 - Built 10+ REST APIs secured with Spring Security and JWT, with role-based access for users
 - Made ticket validation idempotent so repeat scans of the same ticket are rejected
 - Designed normalized PostgreSQL schemas covering 5+ booking lifecycle states; query efficiency improved 30%
