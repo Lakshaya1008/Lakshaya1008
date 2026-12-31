@@ -91,7 +91,8 @@ A comprehensive event management system with role-based access control for organ
 - Containerized services with Docker, cutting environment setup time by 60%
 
 ### 📧 Smart Email Assistant
-**Spring Boot • React.js • PostgreSQL • Gemini API**
+**Spring Boot • React.js • PostgreSQL • Gemini API**  
+🔗 [Live Demo](https://answermark.lakshayajain.dev)
 
 AI-powered email generation tool with context-aware and tone-adjustable responses.
 
